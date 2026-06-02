@@ -41,4 +41,4 @@ Tant que ton outil reste un proto perso, il vit ici, tranquille. Le jour où il 
 
 ## Contact
 
-Une question, un accès à demander, un coup de main : *[à compléter — nom / canal Teams / mail R&D]*
+Une question, un accès à demander, un coup de main : *[Matteo Chapuy / m.chapuy@acoustique-delhom.com]*
